@@ -20,7 +20,7 @@ print(round(47.5))   # -> 48
 print(+2)   # -> 2
 print(2++2)   #-> 4
 print(4 2)   #-> SyntaxError: invalid syntax. Perhaps you forgot a comma?
-round42.5)   #-> SyntaxError: unmatched ')’
+#round42.5)   #-> SyntaxError: unmatched ')’
 
 #placing a plus sign before a number returns the number itself, with the plus sign omitted. Placing
 #two consecutive plus signs between two numbers results in the standard addition of those numbers,
