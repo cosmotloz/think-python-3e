@@ -7,7 +7,7 @@ print(round(45.5))   # -> 46
 print(round(46.5))   # -> 46
 print(round(47.5))   # -> 48
 
-#round() rounds to the nearest even number when the value is exactly .5
+#round() rounds to the nearest even number when the value is exactly .5.
 #I was curious to find out the reason for this convention. I discovered that always rounding
 #up or always rounding down can, on a large scale, distort the original result more than
 #rounding up sometimes and down at other times, which is exactly how this type of rounding works.
@@ -22,7 +22,7 @@ print(2++2)   #-> 4
 print(4 2)   #-> SyntaxError: invalid syntax. Perhaps you forgot a comma?
 round42.5)   #-> SyntaxError: unmatched ')’
 
-#Placing a plus sign before a number returns the number itself, with the plus sign omitted. Placing
+#placing a plus sign before a number returns the number itself, with the plus sign omitted. Placing
 #two consecutive plus signs between two numbers results in the standard addition of those numbers,
 #as like signs yield positive results in multiplication-like operations. In all other cases, the
 #result is a syntax error due to invalid syntax.
@@ -43,3 +43,31 @@ print(type(type))   #-> <class 'type'>
 #the results were as expected. Although I am not familiar with the <class 'builtin_function_or_method'>.
 #I wonder why non-integer numbers are called "floating-point" (or simply "floats"), perhaps it has
 #something to do with discrete versus continuous units, or the Cartesian plane.
+
+#Exercise: how many seconds are there in 42 minutes 42 seconds? How many miles are there in 10 kilometers? Hint:
+#there are 1.61 kilometers in a mile. If you run a 10 kilometer race in 42 minutes 42 seconds, what is
+#your average pace in seconds per mile? What is your average pace in minutes and seconds per mile?
+
+#responding respectively, in 42 minutes there are 60 seconds per minute, that is
+print(42*60)   #-> 2520
+#so we must add that to the remaining 42 seconds, thus
+print(2520 + 42)   #-> 2562
+#that is 2562 seconds.
+#since one mile is 1.61 km, we need to see how many miles fit into 10 km. The conventional operation for this is
+#division, thus
+print(10/1.61)   #-> 6.211180124223602
+#that is ~6.21 miles
+#since 10 km is ~6.21 mi, and 42 minutes and 42 seconds is 2562 seconds in total, we only need to compare the
+#variations in a ratio (according to the order set), thus
+print(2562/6.21)   #-> 412.56038647342996
+#that is ~412.5 s/mi
+#since it is 42 minutes and 42 seconds, one half is already converted, we need to know how many 60s fit into 42s
+print(42/60)   #-> 0.7
+#simply add 42 + 0.7
+print(42 + 0.7)   #-> 42.7
+#that is 42.7 minutes. Given this, we have a variation of 42.7 minutes in relation to the variation of 6.21 miles
+print(42.7/6.21)   #-> 6.876006441223833
+#that is ~6.876 min/mi. But we need to convert the fractional part back to seconds, it is understood that for
+#every 0.876 minutes there are 60 seconds. 
+print(0.876*60)   #-> 52.56
+#that is ~6:53/mi
