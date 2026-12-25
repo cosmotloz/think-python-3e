@@ -19,7 +19,7 @@ print(round(47.5))   # -> 48
 
 print(+2)   # -> 2
 print(2++2)   #-> 4
-print(4 2)   #-> SyntaxError: invalid syntax. Perhaps you forgot a comma?
+#print(4 2)   #-> SyntaxError: invalid syntax. Perhaps you forgot a comma?
 #round42.5)   #-> SyntaxError: unmatched ')’
 
 #placing a plus sign before a number returns the number itself, with the plus sign omitted. Placing
@@ -29,7 +29,7 @@ print(4 2)   #-> SyntaxError: invalid syntax. Perhaps you forgot a comma?
 
 #Exercise: what is the type of the value of the following expressions? Make your best guess for each
 #one, and then use type to find out.
-765; 2.718; '2 pi'; abs(-7); abs(-7.0); abs; int; type .
+#765; 2.718; '2 pi'; abs(-7); abs(-7.0); abs; int; type .
 
 print(type(765))   #-> <class 'int'>
 print(type(2.718))   #-> <class 'float'>
