@@ -43,7 +43,7 @@ def bottle_verse(i):
 
 bottle_verse(99)
 
-#if you want to print the whole song, you can use this for loop, which counts down from 99 to 1 . You don’t have to completely understand this example— we’ll learn
+#Exercise: if you want to print the whole song, you can use this for loop, which counts down from 99 to 1 . You don’t have to completely understand this example— we’ll learn
 #more about for loops and the range function later.
 
 def bottle_verse(i):
