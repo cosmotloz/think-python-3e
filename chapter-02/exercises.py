@@ -31,15 +31,18 @@ print("Hello World");   #-> Hello World
 
 import math
 
-#O raio está em cm
+#the radius is in cm
 radius = 5
-#O volume está em cm³, e aproximado
+#The volume is in cm³ and approximate. It is simply the formula given earlier, with each respective variable substituted. 
 volume = (4/3) * math.pi * math.pow(radius, 3)
-print('o volume é', volume)   #-> o volume é 523.5987755982989
+#just call the function now.
+print('the volume is', volume)   #-> the volume is 523.5987755982989
 
+#use mathematical operations correctly
 x = math.pow(math.sin(42), 2) + math.pow(math.cos(42), 2)
-print('o valor de x é', x)   #-> o valor de x é 1.0
+print('the value of x is', x)   #-> the value of x is é 1.0
 
+#use mathematical operations correctly
 i = math.e ** 2
 ii = math.pow(math.e, 2)
 iii = math.exp(2)
