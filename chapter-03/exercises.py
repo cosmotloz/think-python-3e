@@ -5,7 +5,8 @@
 def print_right(text):
   x = len(text)
   print(" " * (40-x) + text)
-#we are replicating the empty spaces to the desired quantity, which is 40 columns, but, the length of the text must be subtracted so that it fits and its last letter is in the 40th column. 
+#we are replicating the empty spaces to the desired quantity, which is 40 columns, but, the length of the text must be subtracted so that it fits and its
+#last letter is in the 40th column. 
 print_right('oi')
 
 
@@ -14,7 +15,10 @@ print_right('oi')
 def triangle(text, i):
   for u in range(i):
     print(text * (u+1))
-#note that "i" represents the height of the triangle in terms of rows. The "range(i)" function generates a sequence of numbers starting from zero, for instance, if i = 4, the argument for "range" becomes 4, and the generated numbers are (0, 1, 2, 3), represented here by "u". Since there are four such numbers, the "for" loop executes 4 times. The "print" statement outputs (u+1), which prevents multiplication by zero within the print argument and avoids the creation of an empty line.
+#note that "i" represents the height of the triangle in terms of rows. The "range(i)" function generates a sequence of numbers starting from zero, for
+#instance, if i = 4, the argument for "range" becomes 4, and the generated numbers are (0, 1, 2, 3), represented here by "u". Since there are four such
+#numbers, the "for" loop executes 4 times. The "print" statement outputs (u+1), which prevents multiplication by zero within the print argument and
+#avoids the creation of an empty line.
 triangle('J', 7)
 
 #Exercise: write a function called rectangle that takes a string and two integers and draws a rectangle with the given width and height, made up of copies of 
