@@ -40,7 +40,7 @@ print('the volume is', volume)   #-> the volume is 523.5987755982989
 
 #use mathematical operations correctly
 x = math.pow(math.sin(42), 2) + math.pow(math.cos(42), 2)
-print('the value of x is', x)   #-> the value of x is é 1.0
+print('the value of x is', x)   #-> the value of x is 1.0
 
 #use mathematical operations correctly
 i = math.e ** 2
