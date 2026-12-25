@@ -27,3 +27,19 @@ round42.5)   #-> SyntaxError: unmatched ')’
 #as like signs yield positive results in multiplication-like operations. In all other cases, the
 #result is a syntax error due to invalid syntax.
 
+#Exercise: what is the type of the value of the following expressions? Make your best guess for each
+#one, and then use type to find out.
+765; 2.718; '2 pi'; abs(-7); abs(-7.0); abs; int; type .
+
+print(type(765))   #-> <class 'int'>
+print(type(2.718))   #-> <class 'float'>
+print(type('2 pi'))   #-> <class 'str'>
+print(type(abs(-7)))   #-> <class 'int'>
+print(type(abs(-7.0)))   #-> <class 'float'>
+print(type(abs))   #-> <class 'builtin_function_or_method'>
+print(type(int))   #-> <class 'type'>
+print(type(type))   #-> <class 'type'>
+
+#the results were as expected. Although I am not familiar with the <class 'builtin_function_or_method'>.
+#I wonder why non-integer numbers are called "floating-point" (or simply "floats"), perhaps it has
+#something to do with discrete versus continuous units, or the Cartesian plane.
