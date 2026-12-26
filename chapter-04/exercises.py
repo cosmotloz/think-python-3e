@@ -75,27 +75,31 @@ def triangle(r, a):
   left(90+a)
   forward(r)
   left(180-a)
-#draw an isosceles triangle contained within a polygon.  
+#draw an horizontal isosceles triangle contained within a polygon.  
 #detailed logic in notes.md (isosceles triangle geometry).
 
+#θ = peak angle of each isosceles triangle 
 def draw_pie(n, r):
-  a = 360/n
+  θ = 360/n
+#each angle of the peak will be 360° divided by the number of triangles (components of 360°)
   for i in range(n):
-    triangle(r, a/2)
-    left(a)
-#soon
+    triangle(r, θ/2)
+    left(θ)
+#repeat "n" triangles. Make the triangle point towards its own midpoint of the base; when finished, it should turn θ degrees to the left to create
+#the new triangle. 
 
+#x = radius, y = angle.
 def petal(x, y):
   for i in range(2):
     arc(x, y)
     left(180-y)
-#soon
+#draw the arc in y degrees, point the turtle towards its own center, turning it upside down (180°) minus the angle of the arc itself.
 
 def flower(n, x, y):
   for i in range(n):
     petal(x, y)
-    left(360.0/n)
-#soon
+    left(360/n)
+#make "n" petals, the angle you must turn to make each petal is precisely the imaginary central circle divided into "n" points.
 
 make_turtle()
 rectangle(80, 40)
@@ -108,6 +112,7 @@ parallelogram(60, 30, 30)
 
 make_turtle(delay=0, width=800, height=800)
 draw_pie(6, 50)
+#set the delay to 0 to make the drawing come out faster. Increase the canvas size if it's insufficient.
 
 make_turtle(delay=0, width=800, height=800)
 flower(6, 50, 60)
