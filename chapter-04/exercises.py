@@ -85,7 +85,7 @@ def draw_pie(n, r):
   for i in range(n):
     triangle(r, θ/2)
     left(θ)
-#repeat "n" triangles. Make the triangle point towards its own midpoint of the base; when finished, it should turn θ degrees to the left to create
+#repeat "n" triangles. Make the triangle point towards its own midpoint of the base, when finished, it should turn θ degrees to the left to create
 #the new triangle. 
 
 #x = radius, y = angle.
