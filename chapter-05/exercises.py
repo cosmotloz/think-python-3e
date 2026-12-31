@@ -56,7 +56,7 @@ def draw(length):
 make_turtle()
 draw(60)
 
-#That seems difficult. It's clearly a fractal. The angle and factor are virtually arbitrary (even though the factor must be decimal). Basically, the function creates a figure recursively
+#that seems difficult. It's clearly a fractal. The angle and factor are virtually arbitrary (even though the factor must be decimal). Basically, the function creates a figure recursively
 #the condition of "length" > 5 ensures that we don't keep creating the figure infinitely. Since the factor is decimal, the "length" will be
 #multiplied until it is less than five, resulting in a "base-case" specimen. The smaller the factor, the greater the speed at which the "length" will become less than five, therefore,
 #the figure will be smaller considering the same "length".
