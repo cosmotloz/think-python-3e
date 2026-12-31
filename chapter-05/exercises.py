@@ -33,3 +33,30 @@ def is_triangle(x, y, z):
 #(greater than or equal to) should be used to allow for degenerate triangles, which in my opinion is imprecise, but the statement obliges us to use it.
 #the sides must be positive, there is no such thing as a negative "distance".
 is_triangle(6, 6, 70)   #-> No
+
+#Exercise: the following exercises use the jupyturtle module, described in Chapter 4. Read the following function and see if you can figure out what it does.
+#Then run it and see if you got it right. Adjust the values of length , angle , and factor and see what effect they have on the result. If you are
+#not sure you understand how it works, try asking a virtual assistant.
+
+from jupyturtle import forward, left, right, back, maketurtle
+
+def draw(length):
+   angle = 50
+   factor = 0.6
+
+   if length > 5:
+      forward(length)
+      left(angle)
+      draw(factor * length)
+      right(2 * angle)
+      draw(factor * length)
+      left(angle)
+      back(length)
+
+make_turtle()
+draw(60)
+
+#That seems difficult. It's clearly a fractal. The angle and factor are virtually arbitrary (even though the factor must be decimal). Basically, the function creates a figure recursively
+#the condition of "length" > 5 ensures that we don't keep creating the figure infinitely. Since the factor is decimal, the "length" will be
+#multiplied until it is less than five, resulting in a "base-case" specimen. The smaller the factor, the greater the speed at which the "length" will become less than five, therefore,
+#the figure will be smaller considering the same "length".
