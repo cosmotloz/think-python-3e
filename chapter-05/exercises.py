@@ -38,7 +38,7 @@ is_triangle(6, 6, 70)   #-> No
 #Then run it and see if you got it right. Adjust the values of length , angle , and factor and see what effect they have on the result. If you are
 #not sure you understand how it works, try asking a virtual assistant.
 
-from jupyturtle import forward, left, right, back, maketurtle
+from jupyturtle import forward, left, right, back, make_turtle
 
 def draw(length):
    angle = 50
@@ -56,7 +56,7 @@ def draw(length):
 make_turtle()
 draw(60)
 
-#that seems difficult. It's clearly a fractal. The angle and factor are virtually arbitrary (even though the factor must be decimal). Basically, the function creates a figure recursively
-#the condition of "length" > 5 ensures that we don't keep creating the figure infinitely. Since the factor is decimal, the "length" will be
+#that seems difficult. It's clearly a fractal. The angle and factor are virtually arbitrary (even though the factor must be less than one, and positive). Basically, the function creates a figure recursively
+#the condition of "length" > 5 ensures that we don't keep creating the figure infinitely. Since the factor is less than one, the "length" will be
 #multiplied until it is less than five, resulting in a "base-case" specimen. The smaller the factor, the greater the speed at which the "length" will become less than five, therefore,
 #the figure will be smaller considering the same "length".
