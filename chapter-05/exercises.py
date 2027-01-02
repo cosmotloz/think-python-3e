@@ -38,6 +38,7 @@ is_triangle(6, 6, 70)   #-> No
 #Then run it and see if you got it right. Adjust the values of length , angle , and factor and see what effect they have on the result. If you are
 #not sure you understand how it works, try asking a virtual assistant.
 
+import jupyturtle
 from jupyturtle import forward, left, right, back, make_turtle
 
 def draw(length):
@@ -60,3 +61,28 @@ draw(60)
 #the function creates a figure recursively, the condition of "length" > 5 ensures that we don't keep creating the figure infinitely. Since the factor is less than
 #one, the "length" will be multiplied until it is less than five, resulting in a "base-case" specimen. The smaller the factor, the greater the speed at which the
 #"length" will become less than five, therefore, the figure will be smaller considering the same "length".
+
+#Exercise: ask a virtual assistant, “What is the Koch curve?” To draw a Koch curve with length x , all you have to do is: 1. Draw a Koch curve with length x/3 .
+#2. Turn left 60 degrees. 3. Draw a Koch curve with length x/3 . 4. Turn right 120 degrees. 5. Draw a Koch curve with length x/3 . 6. Turn left 60 degrees. 7.
+#Draw a Koch curve with length x/3 . The exception is if x is less than 5 —in that case, you can just draw a straight line with length x . Write a function
+#called koch that takes x as a parameter and draws a Koch curve with the given length.
+
+def koch(x):
+   if x >= 5:
+      koch(x/3)
+      left(60)
+      koch(x/3)
+      right(120)
+      koch(x/3)
+      left(60)
+      koch(x/3)
+
+   else:
+      forward(x)
+
+make_turtle(delay=0)
+koch(120)
+
+#it is a bit strange to imagine, but it's a recursion that divides 120 by powers of 3 until it reaches a number less than five. It will do this 3 times in
+#total—three times the number of times the Koch function was called 4 times, so 4³ = 64. There will be 64 segments, forming the fractal, following the
+#instructions (left, right, etc.) recursively. The length of the line segment is 120/(3³) ≈ 4.4
