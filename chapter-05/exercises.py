@@ -84,5 +84,5 @@ make_turtle(delay=0)
 koch(120)
 
 #it is a bit strange to imagine, but it's a recursion that divides 120 by powers of 3 until it reaches a number less than five. It will do this 3 times in
-#total—three times the number of times the Koch function was called 4 times, so 4³ = 64. There will be 64 segments, forming the fractal, following the
+#total three times the number of times the Koch function was called 4 times, so 4³ = 64. There will be 64 segments, forming the fractal, following the
 #instructions (left, right, etc.) recursively. The length of the line segment is 120/(3³) ≈ 4.4
